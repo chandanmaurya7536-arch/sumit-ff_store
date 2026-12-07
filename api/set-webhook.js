@@ -30,7 +30,7 @@ export default async function handler(req, res) {
       tokenEnv: "BOT_TOKEN_SITE5"
     },
     "6": {
-      url: process.env.SITE6_WEBHOOK_URL || "https://sumit-ffstore-green.vercel.app/api/telegram-webhook?site=6",
+      url: process.env.SITE6_WEBHOOK_URL || "https://sumit-ffstore-rj11.vercel.app/api/telegram-webhook?site=6",
       tokenEnv: "BOT_TOKEN_SITE6"
     }
   };
