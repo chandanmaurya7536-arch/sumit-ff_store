@@ -100,7 +100,7 @@
     // SITE 6 - ANKIT
     "sumit-ffstore-rj11.vercel.app": {
       siteId: "6",
-      upiId: "ADD_ANKIT_UPI_ID",
+      upiId: "mauryasell@fam",
       qrPath: "assets/qr6.png",
 
       qrCarouselStatus: "OFF",
