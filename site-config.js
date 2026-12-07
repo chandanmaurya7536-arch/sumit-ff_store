@@ -98,7 +98,7 @@
     },
 
     // SITE 6 - ANKIT
-    "ankit-ffstore.vercel.app": {
+    "sumit-ffstore-rj11.vercel.app": {
       siteId: "6",
       upiId: "ADD_ANKIT_UPI_ID",
       qrPath: "assets/qr6.png",
