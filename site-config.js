@@ -87,7 +87,7 @@
     // SITE 5 - SATISH
     "sumit-ffstore-u9la.vercel.app": {
       siteId: "5",
-      upiId: "sumitxselles-1@okhdfcbank",
+      upiId: "satishxjk@fam",
       qrPath: "assets/qr5.png",
 
       qrCarouselStatus: "OFF",
