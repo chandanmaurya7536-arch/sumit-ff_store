@@ -10,7 +10,7 @@ export default async function handler(req, res) {
   // Select webhook using ?site=1 through ?site=6
   const sites = {
     "1": {
-      url: "https://digitalcraftzone.store/api/telegram-webhook?site=1",
+      url: "https://sumitff.store/api/telegram-webhook?site=1",
       tokenEnv: "BOT_TOKEN"
     },
     "2": {
