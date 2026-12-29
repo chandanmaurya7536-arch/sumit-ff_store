@@ -10,7 +10,7 @@
     // SITE 1 - CHANDU
     "sumit-ffstore-store.vercel.app": {
       siteId: "1",
-      upiId: "sonumaurya0070077@okicici",
+      upiId: "kingffstore@nyes",
       qrPath: "assets/qr.png",
 
       qrCarouselStatus: "ON",
@@ -23,7 +23,7 @@
     // SITE 1 - CUSTOM DOMAIN
     "sumitff.store": {
       siteId: "1",
-      upiId: "sonumaurya0070077@okicici",
+      upiId: "kingffstore@nyes",
       qrPath: "assets/qr.png",
 
       qrCarouselStatus: "ON",
@@ -35,7 +35,7 @@
 
     "www.sumitff.store": {
       siteId: "1",
-      upiId: "sonumaurya0070077@okicici",
+      upiId: "kingffstore@nyes",
       qrPath: "assets/qr.png",
 
       qrCarouselStatus: "ON",
